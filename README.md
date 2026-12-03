@@ -14,6 +14,9 @@ Use the "Table of Contents" menu in the top-left corner to explore the list.
 ### Frontend
 - [Frontend Developers Discord](https://discord.com/invite/kx7pk6J) - Friendly creative web developer Discord community.
 
+### General
+- [daily.dev Squads](https://daily.dev/squads/discover) - Free developer communities inside daily.dev, each on one topic, where members share and discuss posts.
+
 ### GoLang
 - [Gophers GoLang Slack Group](https://invite.slack.golangbridge.org/)
 
