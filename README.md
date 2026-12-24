@@ -14,6 +14,9 @@ Use the "Table of Contents" menu in the top-left corner to explore the list.
 ### Frontend
 - [Frontend Developers Discord](https://discord.com/invite/kx7pk6J) - Friendly creative web developer Discord community.
 
+### General
+- [Cybergah Lab](https://t.me/cybergahlab) - Open Telegram group for cybersecurity, OSINT, local AI and software development (Turkish, English and Kurmanji).
+
 ### GoLang
 - [Gophers GoLang Slack Group](https://invite.slack.golangbridge.org/)
 
