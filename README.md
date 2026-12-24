@@ -15,7 +15,7 @@ Use the "Table of Contents" menu in the top-left corner to explore the list.
 - [Frontend Developers Discord](https://discord.com/invite/kx7pk6J) - Friendly creative web developer Discord community.
 
 ### General
-- [DevHarbor](https://t.me/devharborhq) - Small English-speaking Telegram group for developers: Q&A, project feedback, open source, Linux, security and a drones corner.
+- [Cybergah Lab](https://t.me/cybergahlab) - Open Telegram group for cybersecurity, OSINT, local AI and software development (Turkish, English and Kurmanji).
 
 ### GoLang
 - [Gophers GoLang Slack Group](https://invite.slack.golangbridge.org/)
