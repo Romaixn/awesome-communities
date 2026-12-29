@@ -8,6 +8,7 @@ Use the "Table of Contents" menu in the top-left corner to explore the list.
 ## English
 ### AI
 - [Antiburn — AI Coding Workflows](https://antiburn.ai/slack) - A Slack community for developers to exchange practical AI coding-agent workflows, skills, and session-analysis insights.
+- [Certified AI Consultant Program](https://szymonpaluch.com/certified-ai-consultant-program) - A private Discord for AI consultants to discuss client projects, tools and exam preparation. Paid membership by application. Exam fees are separate.
 - [Hugging Face Discord](https://huggingface.co/join/discord) - The AI community building the future.
 - [Leonardo AI](https://discord.gg/leonardo-ai) - Official Leonardo Image generation AI Discord community.
 
